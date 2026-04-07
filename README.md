@@ -79,3 +79,4 @@ src/main/java/com/clinicalassist/
 ## Status
 
 Building in public — Day 1 of 14. Follow the commit history to see the system evolve.
+"# clinicalassist" 
